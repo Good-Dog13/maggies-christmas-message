@@ -9,7 +9,7 @@
 <meta property="og:title" content="Maggie's Christmas Machine">
 <meta property="og:description" content="Maggie made you something for Christmas. Turn your sound on!">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://good-dog13.github.io/maggies-christmas-machine/poster.jpg">
+<meta property="og:image" content="https://good-dog13.github.io/maggies-christmas-machine/poster.jpg?v=2">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 *{box-sizing:border-box}
@@ -28,12 +28,12 @@ button:hover{background:#d9a441;color:#2a0c10}
 <body>
 <h1>Maggie's Christmas Machine</h1>
 <p>Maggie made you something. Turn your sound on and press play!</p>
-<video id="v" controls playsinline preload="metadata" poster="poster.jpg" src="maggies-christmas-machine.mp4"
+<video id="v" controls playsinline preload="metadata" poster="poster.jpg?v=2" src="maggies-christmas-machine.mp4?v=2"
  aria-label="A 45-second Christmas video: Maggie the dog sets off a chain reaction through a decorated cottage, ending in a holiday message."></video>
 <button id="b" type="button">Video stopping and starting? Play the smaller version</button>
 <script>
 const v=document.getElementById("v"),b=document.getElementById("b");
-b.onclick=()=>{const t=v.currentTime;v.src="maggies-christmas-machine-small.mp4";
+b.onclick=()=>{const t=v.currentTime;v.src="maggies-christmas-machine-small.mp4?v=2";
  v.addEventListener("loadedmetadata",()=>{v.currentTime=t;v.play().catch(()=>{});},{once:true});
  v.load();b.textContent="Playing the smaller version";b.disabled=true;v.focus();};
 </script>
