@@ -9,7 +9,7 @@
 <meta property="og:title" content="A Christmas Wish from Kentucky">
 <meta property="og:description" content="Turn your sound on and click the play button.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://good-dog13.github.io/maggies-christmas-message/poster.jpg?v=5">
+<meta property="og:image" content="https://good-dog13.github.io/maggies-christmas-message/poster.jpg?v=6">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 *{box-sizing:border-box}
@@ -30,12 +30,12 @@ button:hover{background:#d9a441;color:#2a0c10}
 <img class="wreath" src="wreath.svg" width="364" height="386" alt="Evergreen Christmas wreath with ornaments and a red bow">
 <h1>A Christmas Wish from Kentucky</h1>
 <p>Turn your sound on and click the play button on the video below.</p>
-<video id="v" controls playsinline preload="metadata" poster="poster.jpg?v=5" src="maggies-christmas-machine.mp4?v=5"
+<video id="v" controls playsinline preload="metadata" poster="poster.jpg?v=6" src="maggies-christmas-machine.mp4?v=6"
  aria-label="A 60-second Christmas video: Maggie the dog sets off a chain reaction through a decorated cottage, ending in a holiday message."></video>
 <button id="b" type="button">Video stopping and starting? Play the smaller version</button>
 <script>
 const v=document.getElementById("v"),b=document.getElementById("b");
-b.onclick=()=>{const t=v.currentTime;v.src="maggies-christmas-machine-small.mp4?v=5";
+b.onclick=()=>{const t=v.currentTime;v.src="maggies-christmas-machine-small.mp4?v=6";
  v.addEventListener("loadedmetadata",()=>{v.currentTime=t;v.play().catch(()=>{});},{once:true});
  v.load();b.textContent="Playing the smaller version";b.disabled=true;v.focus();};
 </script>
